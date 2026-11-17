@@ -1,5 +1,4 @@
 import { site } from '../data/site'
-import { Link } from './RouteLink'
 import styles from './InfoSections.module.css'
 
 const aboutIntro =
@@ -39,10 +38,6 @@ export function AboutSection() {
 
           <div className={styles.aboutLead}>
             <p className={styles.lede}>{aboutIntro}</p>
-            <Link className={styles.textLink} href="#contact">
-              Start a conversation
-              <span aria-hidden="true">↗</span>
-            </Link>
           </div>
         </div>
 
@@ -89,69 +84,6 @@ export function AboutSection() {
               ))}
             </ol>
           </div>
-        </div>
-      </div>
-    </section>
-  )
-}
-
-export function ContactSection() {
-  return (
-    <section
-      id="contact"
-      className={`${styles.contact} theme-dark`}
-      aria-labelledby="contact-title"
-    >
-      <div className={styles.inner}>
-        <p className="eyebrow">Contact / 05</p>
-
-        <div className={styles.contactGrid}>
-          <h2 id="contact-title" className={styles.contactTitle}>
-            Let’s make something
-            <span>meaningful.</span>
-          </h2>
-
-          <div className={styles.contactBody}>
-            <p>
-              Open to remote opportunities. If you are hiring, building a team
-              or have a question about the work, email or phone is the simplest
-              way to reach me.
-            </p>
-
-            <div className={styles.contactMethods}>
-              <a className={styles.email} href={`mailto:${site.email}`}>
-                {site.email}
-                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <path d="M4 12h15M13 6l6 6-6 6" />
-                </svg>
-              </a>
-
-              <a className={styles.phone} href={site.phoneHref}>
-                {site.phone}
-                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                  <path d="M4 12h15M13 6l6 6-6 6" />
-                </svg>
-              </a>
-            </div>
-
-            <div className={styles.contactLinks}>
-              <a
-                href={site.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="GitHub profile (opens in a new tab)"
-              >
-                GitHub / Ninii12
-                <span aria-hidden="true">↗</span>
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <div className={styles.contactFooter}>
-          <span>{site.name}</span>
-          <span>{site.location}</span>
-          <span>Concept portfolio / 2026</span>
         </div>
       </div>
     </section>

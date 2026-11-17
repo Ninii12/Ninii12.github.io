@@ -1,5 +1,6 @@
+import { getFeedPreview } from '../data/feedPreviews'
 import { projects, type Project } from '../data/projects'
-import PhotoMark from './PhotoMark'
+import FeedPreview from './FeedPreview'
 import { Link } from './RouteLink'
 import styles from './CaseStudyPage.module.css'
 
@@ -22,6 +23,7 @@ export default function CaseStudyPage({ project }: CaseStudyPageProps) {
   const currentIndex = projects.findIndex((item) => item.slug === project.slug)
   const previous = projects[(currentIndex - 1 + projects.length) % projects.length]
   const next = projects[(currentIndex + 1) % projects.length]
+  const feedPreview = getFeedPreview(project.slug)
 
   return (
     <article
@@ -56,10 +58,6 @@ export default function CaseStudyPage({ project }: CaseStudyPageProps) {
                   <li key={channel}>{channel}</li>
                 ))}
               </ul>
-            </div>
-
-            <div className={styles.heroMark}>
-              <PhotoMark accent={project.accent} index={project.index} />
             </div>
           </div>
 
@@ -217,6 +215,8 @@ export default function CaseStudyPage({ project }: CaseStudyPageProps) {
                 </article>
               ))}
             </div>
+
+            {feedPreview && <FeedPreview feed={feedPreview} />}
           </section>
 
           <section id="measurement" className={styles.section}>
@@ -291,19 +291,6 @@ export default function CaseStudyPage({ project }: CaseStudyPageProps) {
           <strong>{next.title}</strong>
         </Link>
       </nav>
-
-      <div className={styles.closing}>
-        <div className={styles.inner}>
-          <p className="eyebrow">Continue the conversation</p>
-          <p className={styles.closingTitle}>
-            Want to talk through the thinking?
-          </p>
-          <Link className={styles.closingLink} href="/#contact">
-            Contact Nancy
-            <span aria-hidden="true">↗</span>
-          </Link>
-        </div>
-      </div>
     </article>
   )
 }

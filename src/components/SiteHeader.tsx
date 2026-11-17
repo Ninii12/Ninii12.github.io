@@ -1,12 +1,11 @@
+import { site } from '../data/site'
 import { useLocation } from '../lib/router'
 import { Link } from './RouteLink'
-import ShellMark from './ShellMark'
 import styles from './SiteHeader.module.css'
 
 const navigation = [
   { label: 'Work', hash: '#work' },
   { label: 'About', hash: '#about' },
-  { label: 'Contact', hash: '#contact' },
 ]
 
 export default function SiteHeader() {
@@ -19,14 +18,16 @@ export default function SiteHeader() {
         <Link
           className={styles.brand}
           href="/"
-          aria-label="Nancy Lawrance, back to top"
+          aria-label={`${site.name}, back to top`}
         >
-          <ShellMark className={styles.brandMark} />
-          <span className={styles.name}>Nancy Lawrance</span>
+          <span className={styles.brandMark} aria-hidden="true">
+            N
+          </span>
+          <span className={styles.name}>{site.name}</span>
         </Link>
 
         <nav className={styles.nav} aria-label="Main navigation">
-          <span className={styles.navMeta}>Portfolio / 2026</span>
+          <span className={styles.navMeta}>Social Media / 2026</span>
           <ul className={styles.navList}>
             {navigation.map((item) => (
               <li key={item.label}>

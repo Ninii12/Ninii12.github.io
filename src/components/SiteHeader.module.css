@@ -4,9 +4,8 @@
   display: flex;
   min-height: var(--header-height);
   align-items: center;
-  border-bottom: 1px solid var(--ink-950);
-  /* The water canvas provides this layer's colour now. */
-  background: transparent;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-bg);
 }
 
 .inner {
@@ -28,21 +27,35 @@
 }
 
 .brandMark {
-  width: 2.35rem;
-  height: 2.35rem;
+  display: grid;
+  width: 2.5rem;
+  height: 2.5rem;
   flex: 0 0 auto;
+  place-items: center;
+  border-radius: var(--radius-sm);
+  background: var(--color-accent-ink);
+  color: var(--color-inverse-text);
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: var(--weight-semibold);
+  letter-spacing: -0.04em;
+  line-height: 1;
+  user-select: none;
+  font-variation-settings:
+    'SOFT' 0,
+    'WONK' 0;
 }
 
 .name {
   color: var(--color-name);
   font-family: var(--font-display);
-  font-size: 1.45rem;
+  font-size: 1.42rem;
   font-weight: var(--weight-medium);
   letter-spacing: -0.045em;
   line-height: 1;
   font-variation-settings:
-    'SOFT' 0,
-    'WONK' 0;
+    'SOFT' var(--fraunces-soft),
+    'WONK' var(--fraunces-wonk);
 }
 
 .nav {
@@ -133,9 +146,16 @@
   .brandMark {
     width: 2.1rem;
     height: 2.1rem;
+    font-size: 1.2rem;
   }
 
   .name {
     font-size: 1.15rem;
+  }
+}
+
+@media (forced-colors: active) {
+  .navLink::after {
+    background: CanvasText;
   }
 }

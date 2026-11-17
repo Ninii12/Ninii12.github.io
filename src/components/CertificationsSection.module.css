@@ -6,9 +6,10 @@
 
 .certifications {
   padding-block: var(--section-y);
-  border-top: 1px solid var(--ink-950);
-  /* The water canvas provides this layer's colour now. */
-  background: transparent;
+  border-top: 1px solid var(--color-border);
+  /* Warm ivory-to-butter canvas matching the Hero gradient. */
+  background-color: var(--color-bg);
+  background-image: var(--gradient-warm-section);
 }
 
 .heading {
@@ -34,7 +35,7 @@
 
 .title span {
   display: block;
-  color: var(--ink-950);
+  color: var(--color-heading);
   font-style: italic;
   font-weight: var(--weight-regular);
 }
@@ -42,7 +43,7 @@
 .note {
   max-width: 34rem;
   padding-left: var(--space-5);
-  border-left: 1px solid var(--ink-950);
+  border-left: 1px solid var(--color-border);
   color: var(--color-text-muted);
   font-size: var(--text-small);
   line-height: var(--leading-relaxed);
@@ -52,7 +53,7 @@
   display: grid;
   padding-top: var(--space-7);
   margin-top: var(--space-8);
-  border-top: 1px solid var(--ink-950);
+  border-top: 1px solid var(--color-border);
   gap: var(--space-6) var(--space-8);
   grid-template-columns: minmax(0, 1.05fr) minmax(18rem, 0.75fr);
 }
@@ -149,7 +150,7 @@
   justify-content: space-between;
   padding-block: 0.9rem;
   margin-top: var(--space-5);
-  border-block: 1px solid var(--ink-950);
+  border-block: 1px solid var(--color-border);
   color: var(--color-text);
   gap: var(--space-4);
   font-size: var(--text-label);
@@ -193,7 +194,7 @@
   .recordAside {
     padding-top: var(--space-5);
     padding-left: 0;
-    border-top: 1px solid var(--ink-950);
+    border-top: 1px solid var(--color-border);
     border-left: 0;
   }
 }

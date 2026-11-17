@@ -1,17 +1,15 @@
-import { useEffect, useRef } from 'react'
+import { useEffect } from 'react'
 import './App.css'
-import { AboutSection, ContactSection } from './components/InfoSections'
 import CaseStudyPage from './components/CaseStudyPage'
 import CertificationsSection from './components/CertificationsSection'
-import CharmHero from './components/CharmHero'
+import HeroSection from './components/HeroSection'
+import { AboutSection } from './components/InfoSections'
 import PersonalProjectSection from './components/PersonalProjectSection'
+import ProcessSection from './components/ProcessSection'
 import { Link } from './components/RouteLink'
 import SiteHeader from './components/SiteHeader'
-import WaterBackdrop from './components/WaterBackdrop'
 import WorkSection from './components/WorkSection'
 import { getProject } from './data/projects'
-import { useHomeScrollStory } from './hooks/useHomeScrollStory'
-import { useScrollFoundation } from './hooks/useScrollFoundation'
 import { parseRoute, useLocation } from './lib/router'
 
 function NotFound() {
@@ -33,31 +31,7 @@ function NotFound() {
   )
 }
 
-function HomeHeroWork() {
-  const scopeRef = useRef<HTMLDivElement>(null)
-  useHomeScrollStory(scopeRef)
-
-  return (
-    <div ref={scopeRef} className="home-hero-work" data-home-story>
-      <CharmHero />
-      <div className="home-work-entrance">
-        <div
-          className="work-threshold"
-          data-work-threshold
-          aria-hidden="true"
-        >
-          <span className="work-threshold__glow" data-work-glow />
-          <span className="work-threshold__line" data-work-line />
-          <span className="work-threshold__flare" data-work-flare />
-        </div>
-        <WorkSection />
-      </div>
-    </div>
-  )
-}
-
 function App() {
-  useScrollFoundation()
   const location = useLocation()
   const route = parseRoute(location.pathname)
   const project =
@@ -78,7 +52,6 @@ function App() {
 
   return (
     <div className="app-shell">
-      <WaterBackdrop />
       <a className="skip-link" href="#main">
         Skip to content
       </a>
@@ -86,11 +59,12 @@ function App() {
       <main id="main">
         {route.name === 'home' && (
           <>
-            <HomeHeroWork />
-            <PersonalProjectSection />
-            <CertificationsSection />
+            <HeroSection />
             <AboutSection />
-            <ContactSection />
+            <CertificationsSection />
+            <ProcessSection />
+            <WorkSection />
+            <PersonalProjectSection />
           </>
         )}
 

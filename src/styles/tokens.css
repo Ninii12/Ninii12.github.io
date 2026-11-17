@@ -1,115 +1,73 @@
 /* =========================================================
    Nancy Lawrance — editorial design tokens
    ---------------------------------------------------------
-   Pearl paper, deep sea-blue ink, pastel pink / yellow / blue.
-   Flat surfaces, hairline rules and sharp editorial edges.
+   Butter, dusty periwinkle, warm ivory, muted sand and charcoal.
+   Flat surfaces, warm rules and inverse editorial sections.
    ========================================================= */
 
 :root {
   /* -------------------------------------------------------
-     Colour primitives
-     ------------------------------------------------------- */
-
-  --paper-50: #fbf9f4;
-  --paper-100: #f3f0e8;
-  --paper-200: #e9e4da;
-  --paper-300: #d8d2c7;
-
-  --ink-950: #152c44;
-  --ink-900: #1b3a5c;
-  --ink-700: #2e4d68;
-  --ink-500: #4d6a83;
-  --ink-400: #69809a;
-
-  --blush-400: #f6a9c9;
-  --butter-400: #f7d77a;
-  --sea-700: #2f6591;
-
-  --white: #ffffff;
-
-  /* -------------------------------------------------------
      Semantic colours
      ------------------------------------------------------- */
 
- --color-bg: #E8D2CE;
---color-bg-alt: #E8D2CE;
---color-bg-rose: #E8D2CE;
-  --color-surface: var(--paper-50);
-  --color-surface-raised: var(--paper-50);
-  --color-surface-glass: rgba(251, 249, 244, 0.78);
-  --color-surface-glass-strong: rgba(251, 249, 244, 0.92);
+  --color-bg: #fff7e7;
+  --color-bg-alt: #596a98;
+  --color-bg-warm: #f5dea0;
+  --color-surface: #fff7e7;
+  --color-surface-alt: #d9c58e;
 
-  --color-text: var(--ink-950);
-  --color-text-muted: var(--ink-500);
-  --color-heading: var(--ink-950);
+  /* Reusable warm section canvas — mirrors the Hero gradient without doodles. */
+  --gradient-warm-section:
+    radial-gradient(
+      ellipse 90% 72% at 14% 6%,
+      color-mix(in srgb, var(--color-bg-warm) 38%, transparent),
+      transparent 68%
+    ),
+    radial-gradient(
+      ellipse 72% 62% at 88% 92%,
+      color-mix(in srgb, var(--color-surface-alt) 16%, transparent),
+      transparent 70%
+    ),
+    linear-gradient(
+      135deg,
+      var(--color-bg) 0%,
+      color-mix(in srgb, var(--color-bg-warm) 24%, var(--color-bg)) 52%,
+      var(--color-bg) 100%
+    );
 
-  /* Header identity — the name carries its own steady ocean blue. */
-  --color-name: #205e86;
+  --color-text: #29282a;
+  --color-text-muted: rgba(41, 40, 42, 0.78);
+  /* Editorial headings sit in dusty periwinkle on warm grounds. */
+  --color-heading: #596a98;
 
-  --color-accent: var(--blush-400);
-  --color-accent-hover: var(--butter-400);
-  --color-accent-ink: var(--sea-700);
-  --color-accent-decorative: var(--blush-400);
+  /* Header identity — the wordmark is part of the editorial voice. */
+  --color-name: var(--color-heading);
 
-  --color-border: rgba(21, 44, 68, 0.18);
-  --color-border-strong: rgba(21, 44, 68, 0.42);
-  --color-border-glass: rgba(255, 255, 255, 0.7);
-  --color-border-chrome: rgba(255, 255, 255, 0.3);
+  --color-accent: #596a98;
+  --color-accent-hover: #29282a;
+  --color-accent-ink: #29282a;
+  --color-accent-soft: #f5dea0;
 
-  --color-focus: var(--ink-950);
-  --color-focus-inverse: var(--paper-50);
+  /* Blue-tinted hairlines keep the warm sections feeling printed. */
+  --color-border: rgba(89, 106, 152, 0.28);
+  --color-border-strong: rgba(89, 106, 152, 0.66);
+
+  --color-focus: #29282a;
   --focus-ring-width: 2px;
   --focus-ring-offset: 3px;
 
-  --color-inverse-bg: var(--ink-950);
-  --color-inverse-text: var(--paper-50);
-  --color-inverse-muted: #a9bfd2;
+  --color-inverse-bg: #29282a;
+  --color-inverse-text: #fff7e7;
 
-  --color-scrim: rgba(21, 44, 68, 0.72);
-  --color-disabled: rgba(21, 44, 68, 0.34);
+  --color-selection-bg: #d9c58e;
+  --color-selection-text: #29282a;
 
-  --color-selection-bg: var(--blush-400);
-  --color-selection-text: var(--ink-950);
-
-  /* -------------------------------------------------------
-     Editorial gradients and textures
-     ------------------------------------------------------- */
-
-  --gradient-chrome: linear-gradient(
-    135deg,
-    var(--paper-50),
-    var(--paper-200)
-  );
-
-  --gradient-pearl: var(--paper-50);
-
-  --gradient-hero: var(--color-bg);
-
-  --gradient-rose-glow: none;
-
-  --gradient-glass: none;
-
-  /* Pastel trio — soft sail blue, butter yellow, blush pink. */
-  --gradient-metal-text: linear-gradient(
-    100deg,
-    #a8cfe8,
-    var(--butter-400) 48%,
-    var(--blush-400)
-  );
-
-  /* -------------------------------------------------------
-     Water environment — the site-wide pearlescent canvas
-     ------------------------------------------------------- */
-
-  --water-base: #e8d2ce;
-  --water-blush: #f4ccd2;
-  --water-rose: #dfadad;
-  --water-champagne: #f7e4c8;
-  --water-lilac: #cfa9e8;
-  --water-spec: #fffaf2;
-  --water-shadow: #daa0a2;
-  --water-glow: #b9d9e9;
-  --water-strength: 0.92;
+  /* On Dusty Blue — ivory for text and focus, butter for display only. */
+  --color-text-on-dark: #fff7e7;
+  --color-display-on-dark: #f5dea0;
+  --color-border-on-dark: rgba(255, 247, 231, 0.28);
+  --color-border-strong-on-dark: rgba(255, 247, 231, 0.68);
+  --color-focus-on-dark: #fff7e7;
 
   /* -------------------------------------------------------
      Typography
@@ -133,23 +91,23 @@
   --leading-normal: 1.5;
   --leading-relaxed: 1.62;
 
-  --tracking-display: -0.055em;
-  --tracking-h1: -0.045em;
-  --tracking-h2: -0.035em;
-  --tracking-h3: -0.02em;
-  --tracking-label: 0.16em;
+  --tracking-display: -0.04em;
+  --tracking-h1: -0.035em;
+  --tracking-h2: -0.025em;
+  --tracking-h3: -0.015em;
+  --tracking-label: 0.14em;
 
-  --text-display: clamp(3.75rem, 11vw, 11rem);
-  --text-h1: clamp(2.75rem, 6.8vw, 6.5rem);
-  --text-h2: clamp(2rem, 4.4vw, 4rem);
-  --text-h3: clamp(1.5rem, 2.5vw, 2.4rem);
-  --text-h4: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
-  --text-quote: clamp(1.65rem, 1.15rem + 1.7vw, 2.9rem);
+  --text-display: clamp(3.5rem, 9vw, 9rem);
+  --text-h1: clamp(2.5rem, 5.4vw, 5.25rem);
+  --text-h2: clamp(1.85rem, 3.6vw, 3.4rem);
+  --text-h3: clamp(1.4rem, 2.2vw, 2.1rem);
+  --text-h4: clamp(1.2rem, 1.05rem + 0.45vw, 1.45rem);
+  --text-quote: clamp(1.5rem, 1.1rem + 1.5vw, 2.6rem);
   --text-lead: clamp(1.125rem, 1rem + 0.5vw, 1.45rem);
   --text-body: clamp(1rem, 0.92rem + 0.25vw, 1.125rem);
   --text-small: 0.9375rem;
   --text-caption: 0.8125rem;
-  --text-label: 0.6875rem;
+  --text-label: 0.75rem;
   --text-button: 0.8125rem;
   --text-index: clamp(4rem, 10vw, 12rem);
 
@@ -175,7 +133,7 @@
   --space-12: 15rem;
 
   /* -------------------------------------------------------
-     Layout
+     Layout and story geometry
      ------------------------------------------------------- */
 
   --container-max: 92rem;
@@ -189,30 +147,23 @@
   --section-y-lg: clamp(6rem, 12vw, 12rem);
   --hero-min-height: 100svh;
 
+  --story-runway: 220svh;
+  --story-stage: 100svh;
+  --story-overlap: 40svh;
+
   /* -------------------------------------------------------
-     Edges, rules, shadows
+     Edges and rules
      ------------------------------------------------------- */
 
   --radius-xs: 0;
-  --radius-sm: 0;
-  --radius-md: 0;
-  --radius-lg: 0;
-  --radius-xl: 0;
-  --radius-pill: 0;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 14px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
 
   --border-hairline: 1px solid var(--color-border);
   --border-strong: 1px solid var(--color-border-strong);
-  --border-glass: 1px solid var(--color-border-glass);
-  --border-chrome: 1px solid var(--color-border-chrome);
-
-  --shadow-soft: none;
-  --shadow-card: none;
-  --shadow-pearl: none;
-  --shadow-inset: none;
-  --shadow-focus: 0 0 0 0.2rem rgba(247, 215, 122, 0.4);
-
-  --blur-glass: 0;
-  --blur-glow: 0;
 
   --opacity-muted: 0.66;
   --opacity-disabled: 0.4;
@@ -222,12 +173,15 @@
      Stacking order
      ------------------------------------------------------- */
 
+  --z-atmosphere: -1;
   --z-base: 0;
   --z-raised: 10;
   --z-sticky: 100;
   --z-nav: 200;
   --z-menu: 300;
   --z-skip-link: 400;
+  --z-story-next: 2;
+  --z-story-seam: 3;
 
   /* -------------------------------------------------------
      Motion
@@ -252,41 +206,6 @@
   --transition-fast: var(--duration-fast) var(--ease-out);
   --transition-base: var(--duration-base) var(--ease-out);
   --transition-reveal: var(--duration-reveal) var(--ease-out);
-}
-
-/* ---------------------------------------------------------
-   Deliberate dark sections
-   --------------------------------------------------------- */
-
-.theme-dark {
-  --color-bg: var(--ink-950);
-  --color-bg-alt: var(--ink-900);
-  --color-text: var(--paper-50);
-  --color-text-muted: var(--color-inverse-muted);
-  --color-heading: var(--paper-50);
-  --color-accent: var(--blush-400);
-  --color-accent-hover: var(--butter-400);
-  --color-accent-ink: var(--blush-400);
-  --color-border: rgba(251, 249, 244, 0.22);
-  --color-border-strong: rgba(251, 249, 244, 0.44);
-  --color-focus: var(--paper-50);
-  --color-surface: var(--ink-900);
-  --color-surface-raised: var(--ink-900);
-  --color-surface-glass: rgba(251, 249, 244, 0.08);
-  --color-surface-glass-strong: rgba(251, 249, 244, 0.14);
-  --color-scrim: rgba(21, 44, 68, 0.82);
-  --color-selection-bg: var(--blush-400);
-  --color-selection-text: var(--ink-950);
-}
-
-/* ---------------------------------------------------------
-   Project chapter accents — all project colour is neutral;
-   the single pink accent is reserved for editorial emphasis.
-   --------------------------------------------------------- */
-
-[data-project] {
-  --project-accent: var(--color-accent-ink);
-  --project-accent-soft: var(--paper-200);
 }
 
 /* ---------------------------------------------------------
