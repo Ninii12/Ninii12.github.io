@@ -8,6 +8,7 @@ import PersonalProjectSection from './components/PersonalProjectSection'
 import ProcessSection from './components/ProcessSection'
 import { Link } from './components/RouteLink'
 import SiteHeader from './components/SiteHeader'
+import ThingsBuiltSection from './components/ThingsBuiltSection'
 import WorkSection from './components/WorkSection'
 import { getProject } from './data/projects'
 import { parseRoute, useLocation } from './lib/router'
@@ -64,6 +65,7 @@ function App() {
             <CertificationsSection />
             <ProcessSection />
             <WorkSection />
+            <ThingsBuiltSection />
             <PersonalProjectSection />
           </>
         )}

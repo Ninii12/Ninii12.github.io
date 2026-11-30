@@ -5,6 +5,7 @@ import styles from './SiteHeader.module.css'
 
 const navigation = [
   { label: 'Work', hash: '#work' },
+  { label: 'Built', hash: '#things-built' },
   { label: 'About', hash: '#about' },
 ]
 
