@@ -4,6 +4,12 @@ export type ThingsBuiltImage = {
   caption: string
   width: number
   height: number
+  srcSet?: string
+  webpSrcSet?: string
+  thumbnail?: string
+  thumbnailWebp?: string
+  fullSize?: string
+  fullSizeWebp?: string
 }
 
 export type ThingsBuiltProject = {
@@ -11,17 +17,90 @@ export type ThingsBuiltProject = {
   index: string
   title: string
   kind: string
-  status: 'Built' | 'In progress'
+  status: 'Built' | 'In progress' | 'Live'
+  version?: string
+  tagline?: string
+  featured?: boolean
   description: string
   tools: readonly string[]
   images: readonly ThingsBuiltImage[]
   source?: string
+  liveDemo?: string
 }
 
 export const thingsBuilt: readonly ThingsBuiltProject[] = [
   {
-    slug: 'stickynotes',
+    slug: 'content-club',
     index: '01',
+    title: 'Content Club',
+    tagline: 'A quiet place to plan.',
+    kind: 'Social Media Planning & Productivity',
+    status: 'Live',
+    version: 'v1.0.0',
+    featured: true,
+    description:
+      'A local-first social media planning workspace for creators and content managers, featuring a content calendar, post editor, searchable content library, campaign management and social account organisation.',
+    tools: ['React', 'TypeScript', 'Vite', 'IndexedDB'],
+    images: [
+      {
+        src: '/things-built/content-club/dashboard-1280.jpg',
+        srcSet: '/things-built/content-club/dashboard-640.jpg 640w, /things-built/content-club/dashboard-1280.jpg 1280w, /things-built/content-club/dashboard-1920.jpg 1920w',
+        alt: 'Content Club dashboard with one saved draft, overview cards, a December calendar and the upcoming-posts panel.',
+        caption: 'Dashboard & content calendar',
+        width: 2908,
+        height: 1614,
+        thumbnail: '/things-built/content-club/dashboard-320.jpg',
+        thumbnailWebp: '/things-built/content-club/dashboard-320.webp',
+        webpSrcSet: '/things-built/content-club/dashboard-640.webp 640w, /things-built/content-club/dashboard-1280.webp 1280w, /things-built/content-club/dashboard-1920.webp 1920w',
+        fullSizeWebp: '/things-built/content-club/dashboard-full.webp',
+        fullSize: '/things-built/content-club/dashboard-full.jpg',
+      },
+      {
+        src: '/things-built/content-club/library-1280.jpg',
+        srcSet: '/things-built/content-club/library-640.jpg 640w, /things-built/content-club/library-1280.jpg 1280w, /things-built/content-club/library-1920.jpg 1920w',
+        alt: 'Content Library with title and caption search, status and platform filters, and a saved Instagram draft named Test post.',
+        caption: 'Searchable content library',
+        width: 2908,
+        height: 1614,
+        thumbnail: '/things-built/content-club/library-320.jpg',
+        thumbnailWebp: '/things-built/content-club/library-320.webp',
+        webpSrcSet: '/things-built/content-club/library-640.webp 640w, /things-built/content-club/library-1280.webp 1280w, /things-built/content-club/library-1920.webp 1920w',
+        fullSizeWebp: '/things-built/content-club/library-full.webp',
+        fullSize: '/things-built/content-club/library-full.jpg',
+      },
+      {
+        src: '/things-built/content-club/campaigns-1280.jpg',
+        srcSet: '/things-built/content-club/campaigns-640.jpg 640w, /things-built/content-club/campaigns-1280.jpg 1280w, /things-built/content-club/campaigns-1920.jpg 1920w',
+        alt: 'Campaigns workspace in its empty state, explaining how related posts are grouped and offering Create your first campaign.',
+        caption: 'Campaign management',
+        width: 2908,
+        height: 1614,
+        thumbnail: '/things-built/content-club/campaigns-320.jpg',
+        thumbnailWebp: '/things-built/content-club/campaigns-320.webp',
+        webpSrcSet: '/things-built/content-club/campaigns-640.webp 640w, /things-built/content-club/campaigns-1280.webp 1280w, /things-built/content-club/campaigns-1920.webp 1920w',
+        fullSizeWebp: '/things-built/content-club/campaigns-full.webp',
+        fullSize: '/things-built/content-club/campaigns-full.jpg',
+      },
+      {
+        src: '/things-built/content-club/accounts-1280.jpg',
+        srcSet: '/things-built/content-club/accounts-640.jpg 640w, /things-built/content-club/accounts-1280.jpg 1280w, /things-built/content-club/accounts-1920.jpg 1920w',
+        alt: 'Social Accounts workspace in its empty state with guidance for organising profiles and an Add your first account button.',
+        caption: 'Social account organisation',
+        width: 2908,
+        height: 1614,
+        thumbnail: '/things-built/content-club/accounts-320.jpg',
+        thumbnailWebp: '/things-built/content-club/accounts-320.webp',
+        webpSrcSet: '/things-built/content-club/accounts-640.webp 640w, /things-built/content-club/accounts-1280.webp 1280w, /things-built/content-club/accounts-1920.webp 1920w',
+        fullSizeWebp: '/things-built/content-club/accounts-full.webp',
+        fullSize: '/things-built/content-club/accounts-full.jpg',
+      },
+    ],
+    liveDemo: 'https://ninii12.github.io/Content-Club/',
+    source: 'https://github.com/Ninii12/Content-Club',
+  },
+  {
+    slug: 'stickynotes',
+    index: '02',
     title: 'StickyNotes',
     kind: 'Native macOS app',
     status: 'Built',
@@ -41,7 +120,7 @@ export const thingsBuilt: readonly ThingsBuiltProject[] = [
   },
   {
     slug: 'archive-library',
-    index: '02',
+    index: '03',
     title: 'Archive Library',
     kind: 'Flutter reading tracker',
     status: 'Built',
@@ -68,7 +147,7 @@ export const thingsBuilt: readonly ThingsBuiltProject[] = [
   },
   {
     slug: 'miwa',
-    index: '03',
+    index: '04',
     title: 'Miwa',
     kind: 'AI Creative Director / Prototype',
     status: 'In progress',
