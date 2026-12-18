@@ -4,7 +4,6 @@ import { Link } from './RouteLink'
 import styles from './SiteHeader.module.css'
 
 const navigation = [
-  { label: 'Marketing', hash: '#marketing' },
   { label: 'Work', hash: '#work' },
   { label: 'Built', hash: '#things-built' },
   { label: 'About', hash: '#about' },
