@@ -1,8 +1,8 @@
 /* =========================================================
    Nancy Lawrance — editorial design tokens
    ---------------------------------------------------------
-   Butter, dusty periwinkle, warm ivory, muted sand and charcoal.
-   Flat surfaces, warm rules and inverse editorial sections.
+   Cream, Cherry Blossom and plum.
+   Soft surfaces, tinted rules and dark text.
    ========================================================= */
 
 :root {
@@ -10,11 +10,11 @@
      Semantic colours
      ------------------------------------------------------- */
 
-  --color-bg: #fff7e7;
-  --color-bg-alt: #596a98;
-  --color-bg-warm: #f5dea0;
-  --color-surface: #fff7e7;
-  --color-surface-alt: #d9c58e;
+  --color-bg: #fdfecf;
+  --color-bg-alt: #fbb2c0;
+  --color-bg-warm: #fbe0de;
+  --color-surface: #fffde9;
+  --color-surface-alt: #fbb2c0;
 
   /* Reusable warm section canvas — mirrors the Hero gradient without doodles. */
   --gradient-warm-section:
@@ -35,39 +35,39 @@
       var(--color-bg) 100%
     );
 
-  --color-text: #29282a;
-  --color-text-muted: rgba(41, 40, 42, 0.78);
-  /* Editorial headings sit in dusty periwinkle on warm grounds. */
-  --color-heading: #596a98;
+  --color-text: #38212d;
+  --color-text-muted: rgba(56, 33, 45, 0.82);
+  /* Dark plum provides contrast on both background colours. */
+  --color-heading: #70354d;
 
   /* Header identity — the wordmark is part of the editorial voice. */
   --color-name: var(--color-heading);
 
-  --color-accent: #596a98;
-  --color-accent-hover: #29282a;
-  --color-accent-ink: #29282a;
-  --color-accent-soft: #f5dea0;
+  --color-accent: #70354d;
+  --color-accent-hover: #38212d;
+  --color-accent-ink: #38212d;
+  --color-accent-soft: #fbb2c0;
 
-  /* Blue-tinted hairlines keep the warm sections feeling printed. */
-  --color-border: rgba(89, 106, 152, 0.28);
-  --color-border-strong: rgba(89, 106, 152, 0.66);
+  /* Plum-tinted rules connect the two background colours. */
+  --color-border: rgba(112, 53, 77, 0.28);
+  --color-border-strong: rgba(112, 53, 77, 0.66);
 
-  --color-focus: #29282a;
+  --color-focus: #38212d;
   --focus-ring-width: 2px;
   --focus-ring-offset: 3px;
 
-  --color-inverse-bg: #29282a;
-  --color-inverse-text: #fff7e7;
+  --color-inverse-bg: #38212d;
+  --color-inverse-text: #fdfecf;
 
-  --color-selection-bg: #d9c58e;
-  --color-selection-text: #29282a;
+  --color-selection-bg: #fbb2c0;
+  --color-selection-text: #38212d;
 
-  /* On Dusty Blue — ivory for text and focus, butter for display only. */
-  --color-text-on-dark: #fff7e7;
-  --color-display-on-dark: #f5dea0;
-  --color-border-on-dark: rgba(255, 247, 231, 0.28);
-  --color-border-strong-on-dark: rgba(255, 247, 231, 0.68);
-  --color-focus-on-dark: #fff7e7;
+  /* Text and borders for Cherry Blossom sections. */
+  --color-text-on-blossom: #38212d;
+  --color-display-on-blossom: #70354d;
+  --color-border-on-blossom: rgba(56, 33, 45, 0.28);
+  --color-border-strong-on-blossom: rgba(56, 33, 45, 0.68);
+  --color-focus-on-blossom: #38212d;
 
   /* -------------------------------------------------------
      Typography

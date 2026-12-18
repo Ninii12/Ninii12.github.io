@@ -12,20 +12,20 @@
 
 .hero {
   padding-block: var(--space-5) var(--space-8);
-  border-bottom: 1px solid var(--color-border-on-dark);
+  border-bottom: 1px solid var(--color-border-on-blossom);
   background: var(--color-bg-alt);
 }
 
 .hero :focus-visible {
-  outline-color: var(--color-focus-on-dark);
+  outline-color: var(--color-focus-on-blossom);
 }
 
 .hero :global(.eyebrow) {
-  color: var(--color-text-on-dark);
+  color: var(--color-text-on-blossom);
 }
 
 .hero :global(.eyebrow)::before {
-  background: var(--color-text-on-dark);
+  background: var(--color-text-on-blossom);
 }
 
 .heroBar {
@@ -34,7 +34,7 @@
   justify-content: space-between;
   gap: var(--space-4);
   padding-bottom: 0.8rem;
-  border-bottom: 1px solid var(--color-border-on-dark);
+  border-bottom: 1px solid var(--color-border-on-blossom);
 }
 
 .backLink,
@@ -71,12 +71,12 @@
 }
 
 .hero .backLink {
-  color: var(--color-text-on-dark);
+  color: var(--color-text-on-blossom);
 }
 
 .hero .backLink:hover,
 .hero .backLink:focus-visible {
-  color: var(--color-text-on-dark);
+  color: var(--color-text-on-blossom);
 }
 
 .backLink:hover svg,
@@ -103,8 +103,7 @@
 .title {
   max-width: 12ch;
   margin-top: var(--space-4);
-  /* Large display type only: 4.02:1 against dusty blue. */
-  color: var(--color-display-on-dark);
+  color: var(--color-display-on-blossom);
   font-family: var(--font-display);
   font-size: clamp(3rem, 7vw, 7.5rem);
   font-weight: var(--weight-medium);
@@ -119,7 +118,7 @@
 .deck {
   max-width: 46rem;
   margin-top: var(--space-5);
-  color: var(--color-text-on-dark);
+  color: var(--color-text-on-blossom);
   font-size: var(--text-lead);
   line-height: var(--leading-relaxed);
 }
@@ -133,8 +132,8 @@
 
 .channels li {
   padding: 0.26rem 0.55rem;
-  border: 1px solid var(--color-border-strong-on-dark);
-  color: var(--color-text-on-dark);
+  border: 1px solid var(--color-border-strong-on-blossom);
+  color: var(--color-text-on-blossom);
   font-size: var(--text-label);
   font-weight: var(--weight-medium);
   letter-spacing: 0.1em;
@@ -280,7 +279,6 @@
 .challenge h3 {
   max-width: 30ch;
   margin-top: var(--space-3);
-  /* Periwinkle fails AA at this size on sand; keep this callout charcoal. */
   color: var(--color-text);
   font-family: var(--font-display);
   font-size: var(--text-h3);

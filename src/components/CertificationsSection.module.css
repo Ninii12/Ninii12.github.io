@@ -7,7 +7,7 @@
 .certifications {
   padding-block: var(--section-y);
   border-top: 1px solid var(--color-border);
-  /* Warm ivory-to-butter canvas matching the Hero gradient. */
+  /* Cream and blush canvas matching the Hero gradient. */
   background-color: var(--color-bg);
   background-image: var(--gradient-warm-section);
 }

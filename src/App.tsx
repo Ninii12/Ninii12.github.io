@@ -3,6 +3,7 @@ import './App.css'
 import CaseStudyPage from './components/CaseStudyPage'
 import CertificationsSection from './components/CertificationsSection'
 import HeroSection from './components/HeroSection'
+import MarketingSection from './components/MarketingSection'
 import { AboutSection } from './components/InfoSections'
 import PersonalProjectSection from './components/PersonalProjectSection'
 import ProcessSection from './components/ProcessSection'
@@ -64,6 +65,7 @@ function App() {
             <AboutSection />
             <CertificationsSection />
             <ProcessSection />
+            <MarketingSection />
             <WorkSection />
             <ThingsBuiltSection />
             <PersonalProjectSection />

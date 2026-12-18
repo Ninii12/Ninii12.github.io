@@ -33,7 +33,7 @@
 
   position: relative;
   padding-block: var(--section-y-lg);
-  border-top: 1px solid var(--color-border-on-dark);
+  border-top: 1px solid var(--color-border-on-blossom);
   /* Dusty-blue editorial canvas with hand-drawn cloud sketches. */
   background-color: var(--color-bg-alt);
   background-image: var(--work-clouds);
@@ -43,15 +43,15 @@
 }
 
 .work :focus-visible {
-  outline-color: var(--color-focus-on-dark);
+  outline-color: var(--color-focus-on-blossom);
 }
 
 .work :global(.eyebrow) {
-  color: var(--color-text-on-dark);
+  color: var(--color-text-on-blossom);
 }
 
 .work :global(.eyebrow)::before {
-  background: var(--color-text-on-dark);
+  background: var(--color-text-on-blossom);
 }
 
 .inner {
@@ -70,8 +70,7 @@
 .title {
   max-width: 13ch;
   margin-top: var(--space-4);
-  /* 5:1 against dusty blue. */
-  color: var(--color-text-on-dark);
+  color: var(--color-text-on-blossom);
   font-family: var(--font-display);
   font-size: var(--text-h1);
   font-weight: var(--weight-medium);
@@ -84,7 +83,7 @@
 
 .title span {
   display: block;
-  color: var(--color-text-on-dark);
+  color: var(--color-text-on-blossom);
   font-style: italic;
   font-weight: var(--weight-regular);
 }
@@ -92,8 +91,8 @@
 .note {
   max-width: 34rem;
   padding-left: var(--space-5);
-  border-left: 1px solid var(--color-border-on-dark);
-  color: var(--color-text-on-dark);
+  border-left: 1px solid var(--color-border-on-blossom);
+  color: var(--color-text-on-blossom);
   font-size: var(--text-small);
   line-height: var(--leading-relaxed);
 }

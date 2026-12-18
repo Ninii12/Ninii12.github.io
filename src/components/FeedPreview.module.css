@@ -26,12 +26,12 @@
 
 .feed[data-feed='travel'] {
   --feed-bg: var(--color-bg-alt);
-  --feed-ink: var(--color-text-on-dark);
-  --feed-muted: rgba(255, 247, 231, 0.92);
-  --feed-rule: var(--color-border-strong-on-dark);
-  --feed-accent: var(--color-display-on-dark);
+  --feed-ink: var(--color-text-on-blossom);
+  --feed-muted: var(--color-text-muted);
+  --feed-rule: var(--color-border-strong-on-blossom);
+  --feed-accent: var(--color-display-on-blossom);
   border-color: var(--color-bg-alt);
-  border-top: 4px solid var(--color-display-on-dark);
+  border-top: 4px solid var(--color-display-on-blossom);
 }
 
 .header {
